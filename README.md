@@ -7,7 +7,7 @@
 
 ---
 
-## 🚀 Fitur Utama
+## Fitur Utama
 
 1. **Spreadsheet Interaktif ala Excel**:
    - Pengeditan langsung data nama dan jawaban siswa.
@@ -36,7 +36,7 @@
 
 ---
 
-## 📖 Panduan Penggunaan Aplikasi
+## Panduan Penggunaan Aplikasi
 
 ### Langkah 1: Inisialisasi Sistem (Tampilan Awal)
 1. Buka aplikasi di peramban (browser). Anda akan disambut oleh halaman utama **LISISOL**.
@@ -86,7 +86,7 @@
 
 ---
 
-## 🛠️ Menjalankan Aplikasi di Komputer Lokal
+## Menjalankan Aplikasi di Komputer Lokal
 
 ### Prasyarat
 - Komputer Anda harus terinstal [Node.js](https://nodejs.org/) (versi 16 atau lebih baru disarankan).
